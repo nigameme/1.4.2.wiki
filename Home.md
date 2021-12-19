@@ -1,9 +1,9 @@
 **QRコードを紛失する方が多いので、ブラウザでお気に入り登録をお願いします。**
 ## 目次
-- [各部名称](https://github.com/nigameme/1.4.2/wiki#各部名称)
-- [使い方](https://github.com/nigameme/1.4.2/wiki#使い方)
-- [注意事項](https://github.com/nigameme/1.4.2/wiki#注意事項)
-- [自動化機能](https://github.com/nigameme/1.4.2/wiki#自動化機能)
+- [各部名称](https://github.com/nigameme/DP1.0/wiki#各部名称)
+- [使い方](https://github.com/nigameme/DP1.0/wiki#使い方)
+- [注意事項](https://github.com/nigameme/DP1.0/wiki#注意事項)
+- [自動化機能](https://github.com/nigameme/DP1.0/wiki#自動化機能)
 - [[お問い合わせ]]
 
 ## 各部名称
