@@ -1,9 +1,9 @@
 **QRコードを紛失する方が多いので、ブラウザでお気に入り登録をお願いいたします。**
 ## 目次
-- [各部名称](https://github.com/nigameme/1.4.1/wiki#各部名称)
-- [使い方](https://github.com/nigameme/1.4.1/wiki#使い方)
-- [注意事項](https://github.com/nigameme/1.4.1/wiki#注意事項)
-- [自動化機能](https://github.com/nigameme/1.4.1/wiki#自動化機能)
+- [各部名称](https://github.com/nigameme/1.4.2/wiki#各部名称)
+- [使い方](https://github.com/nigameme/1.4.2/wiki#使い方)
+- [注意事項](https://github.com/nigameme/1.4.2/wiki#注意事項)
+- [自動化機能](https://github.com/nigameme/1.4.2/wiki#自動化機能)
 - [[お問い合わせ]]
 
 ## 各部名称
@@ -28,7 +28,7 @@
 
 - **Micro USBポート**  
 ここにUSBケーブルを接続します。   
-非常にもげやすいので注意して取り扱ってください。  
+USBケーブルを取り外す際は、この蓋部分を抑えながら外してください。
 </details>
 
 ## 使い方
