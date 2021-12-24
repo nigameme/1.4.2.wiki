@@ -127,8 +127,3 @@ TVモードで使用する場合は、ドック横のUSB端子に接続してく
 25. [[ワット回収]]
 26. [[IDくじ回収]]
 
-### ライセンス
-Copyright (c) 2019 celclow  
-Released under the MIT license  
-https://opensource.org/licenses/mit-license.php
-
