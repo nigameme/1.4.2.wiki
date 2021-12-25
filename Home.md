@@ -7,8 +7,6 @@
 - [[お問い合わせ]]
 
 ## 各部名称
-<details>
-<summary>タップすると展開します。</summary>
 
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
